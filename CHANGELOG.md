@@ -5,6 +5,14 @@ All notable changes to Line Highlighter will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.5](https://github.com/kylechadha/line-highlighter/compare/line-highlighter-v2.3.4...line-highlighter-v2.3.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* run on file:// pages, disable popup toggle when page unsupported ([ac83623](https://github.com/kylechadha/line-highlighter/commit/ac836235de11db16f99ed6d3d70cb44eb6187ffd))
+* run on file:// pages, warn when page unsupported ([a755992](https://github.com/kylechadha/line-highlighter/commit/a75599240569d58863a48092a2195374939962d5))
+
 ## [2.3.4](https://github.com/kylechadha/line-highlighter/compare/line-highlighter-v2.3.3...line-highlighter-v2.3.4) (2026-09-25)
 
 
