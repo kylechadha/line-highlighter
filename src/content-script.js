@@ -46,6 +46,9 @@
         if (highlighter) {
           updateHighlighterColor();
         }
+      } else if (message.type === 'ping') {
+        // Lets the popup check that this script is running in the tab
+        sendResponse({ ok: true });
       } else if (message.type === 'setEnabled') {
         state.enabled = message.enabled;
         if (state.enabled) {

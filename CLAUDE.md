@@ -29,7 +29,8 @@ Line Highlighter is a Chrome extension that helps users track their reading posi
 - Pointer events disabled on line marker to prevent interference
 - State management tracks enabled/disabled status per tab in background service worker
 - Chrome commands API handles keyboard shortcuts
-- Extension works on all HTTP/HTTPS sites as defined in content script matches
+- Extension works on all HTTP/HTTPS sites and `file://` pages as defined in content script matches. Local files also need the user to turn on "Allow access to file URLs" in `chrome://extensions`
+- Popup pings the content script on open and disables the toggle when no script answers (chrome:// pages, PDFs, file access off, tab opened before install)
 
 ## Development Workflow
 

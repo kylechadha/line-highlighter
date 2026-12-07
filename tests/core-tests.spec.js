@@ -17,6 +17,14 @@ test.describe('Core Tests - Manifest and Build', () => {
     expect(manifest.background?.service_worker).toBeTruthy();
   });
 
+  test('content script matches http, https, and file pages', () => {
+    const manifestPath = path.join(__dirname, '..', 'manifest.json');
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    const matches = manifest.content_scripts[0].matches;
+
+    expect(matches).toEqual(expect.arrayContaining(['http://*/*', 'https://*/*', 'file:///*']));
+  });
+
   test('keyboard shortcuts should be properly configured', () => {
     const manifestPath = path.join(__dirname, '..', 'manifest.json');
     const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));

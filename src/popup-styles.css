@@ -94,6 +94,11 @@ h1 {
   margin-top: 8px;
 }
 
+.toggle-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
 /* Sections */
 .section {
   margin-bottom: 20px;
