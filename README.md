@@ -17,6 +17,8 @@ Press `⌘E` (Mac) or `Alt+L` (Windows/Linux) to turn the highlighter on, then c
 
 **Note:** Change `F` and `V` in the extension popup. Change the on/off and popup shortcuts at `chrome://extensions/shortcuts`.
 
+**Local files:** To use Line Highlighter on local HTML and text files (`file://` pages, not PDFs), open `chrome://extensions`, select Details on Line Highlighter, and turn on "Allow access to file URLs". Chrome does not allow an extension to enable this itself.
+
 ## Features
 
 - **Smart Line Detection**: Automatically detects and highlights the line of text you click on

@@ -39,6 +39,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   
   // Initialize UI
   initToggleButton(isEnabled, tab.id);
+  await checkPageSupported(tab);
   initShortcutInputs();
   initColorPicker();
   updateShortcutDisplay();
@@ -130,6 +131,16 @@ async function saveSettings() {
     }
   } catch (e) {
     console.error('Failed to save settings:', e);
+  }
+}
+
+// Disables the toggle when the content script is not running in the tab
+async function checkPageSupported(tab) {
+  try {
+    await chrome.tabs.sendMessage(tab.id, { type: 'ping' });
+  } catch (e) {
+    document.getElementById('toggle-btn').disabled = true;
+    document.getElementById('status-text').textContent = 'Not running here. Reload, or allow file URLs.';
   }
 }
 
